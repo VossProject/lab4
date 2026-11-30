@@ -1,0 +1,122 @@
+body {
+  background-color: #000000;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+}
+
+body.home {
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3 {
+  text-align: center;
+}
+
+header {
+  background-color: rgba(0, 0, 0, 0.75);
+  padding: 1rem 0;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0 0 0.5rem;
+  letter-spacing: 3px;
+}
+
+nav a {
+  display: inline-block;
+  padding: 0.5rem 0.8rem;
+  font-size: 1.1rem;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+nav a:hover {
+  background-color: #700011;
+}
+
+main {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 1rem 2rem;
+}
+
+.home main {
+  background-color: rgba(0, 0, 0, 0.75);
+  border-radius: 10px;
+  max-width: 500px;
+  text-align: center;
+}
+
+figure {
+  margin: 0 0 1.5rem;
+  text-align: center;
+}
+
+figure img {
+  max-width: 100%;
+  max-height: 500px;
+  border-radius: 10px;
+}
+
+.date {
+  text-align: center;
+  color: #aaaaaa;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.5rem 0;
+}
+
+th,
+td {
+  padding: 0.6rem;
+  text-align: left;
+  border-bottom: 1px solid #333333;
+}
+
+th {
+  background-color: #700011;
+  width: 35%;
+}
+
+td {
+  overflow-wrap: anywhere;
+}
+
+td a,
+main p a,
+figure a {
+  color: #ff6677;
+}
+
+footer {
+  background-color: rgba(0, 0, 0, 0.75);
+  font-size: 0.8rem;
+  color: #cccccc;
+  text-align: center;
+  padding: 1rem 0;
+}
+
+footer img {
+  width: 200px;
+}
+
+@media (max-width: 600px) {
+  main {
+    padding: 1rem;
+  }
+
+  .home main {
+    margin: 2rem 1rem;
+  }
+}

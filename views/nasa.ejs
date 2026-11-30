@@ -1,0 +1,25 @@
+<%- include('partials/head') %>
+
+  <body>
+    <%- include('partials/header') %>
+
+    <main>
+      <h2>NASA Picture of the Day</h2>
+
+      <h3><%= picture.title %></h3>
+      <p class="date"><%= picture.date %></p>
+
+      <figure>
+        <% if (picture.media_type == "image") { %>
+          <img src="<%= picture.hdurl %>" alt="<%= picture.alt %>">
+        <% } else { %>
+          <a href="<%= picture.url %>">Today's pick is a video. Watch it here.</a>
+        <% } %>
+      </figure>
+
+      <p><%- picture.explanation %></p>
+    </main>
+
+    <%- include('partials/footer') %>
+  </body>
+</html>

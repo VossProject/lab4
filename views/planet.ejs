@@ -1,0 +1,47 @@
+<%- include('partials/head') %>
+
+  <body>
+    <%- include('partials/header') %>
+
+    <main>
+      <h2>Planet <%= title %></h2>
+
+      <figure>
+        <img src="<%= image %>" alt="<%= title %>">
+      </figure>
+
+      <p><%= planetInfo.description %></p>
+
+      <table>
+        <tr>
+          <th>Distance from the Sun</th>
+          <td><%= planetInfo.distanceFromSun %></td>
+        </tr>
+        <tr>
+          <th>Length of a year</th>
+          <td><%= planetInfo.yearLength %></td>
+        </tr>
+        <tr>
+          <th>Length of a day</th>
+          <td><%= planetInfo.oneEarthDay %></td>
+        </tr>
+        <tr>
+          <th>Radius</th>
+          <td><%= planetInfo.radius.toLocaleString() %> miles</td>
+        </tr>
+        <tr>
+          <th>Moons</th>
+          <td><%= planetInfo.moons %></td>
+        </tr>
+        <tr>
+          <th>Website</th>
+          <td>
+            <a href="<%= planetInfo.websiteLink %>"><%= planetInfo.websiteLink %></a>
+          </td>
+        </tr>
+      </table>
+    </main>
+
+    <%- include('partials/footer') %>
+  </body>
+</html>
